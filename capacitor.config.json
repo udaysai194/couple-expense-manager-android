@@ -1,0 +1,12 @@
+{
+  "appId": "com.coupleexpense.app",
+  "appName": "Our Expenses",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#f8f5ff"
+  }
+}
